@@ -1,0 +1,44 @@
+class Main(){
+    string car;
+    int speed;
+
+    void name(){
+        System.out.println("Name" + car +, "speed" + speed);
+    }
+}
+    public class demo(){
+        public static void main(string[] args){
+        car myCar = new car();
+        myCar.car = "Lamborgini";
+        myCar.speed = 90;
+        myCar.name();
+    }
+}
+
+
+
+class Student(){
+    String name;
+    int rollno;
+
+    Student(String n, int r){
+        n = name;
+        r = rollno;
+    }
+    void display(){
+        System.out.println("Student" + name +,"and" + rollno);
+    }
+}
+
+    public class Studentinfo(){
+        public static void main(String[] args){
+        Student myStudent = new Student("ayush",43);
+        myStudent.display();
+    }
+}
+
+
+
+
+   
+
